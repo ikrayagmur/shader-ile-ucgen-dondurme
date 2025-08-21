@@ -1,0 +1,20 @@
+#IncludeRegexLine: ^[ 	]*[#%][ 	]*(include|import)[ 	]*[<"]([^">]+)([">])
+
+#IncludeRegexScan: ^.*$
+
+#IncludeRegexComplain: ^$
+
+#IncludeRegexTransform: 
+
+/home/ikra/opengl-lessons/ders5-es2/ders5.c
+stdio.h
+-
+stdlib.h
+-
+math.h
+-
+GLES2/gl2.h
+-
+GLFW/glfw3.h
+-
+

@@ -1,0 +1,12 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "gcc build ders5-es2",
+      "type": "shell",
+      "command": "gcc ders5.c -o ders5 -lglfw -lGLESv2 -ldl -lpthread -lm",
+      "group": { "kind": "build", "isDefault": true },
+      "problemMatcher": ["$gcc"]
+    }
+  ]
+}

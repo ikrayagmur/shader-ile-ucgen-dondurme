@@ -1,0 +1,3 @@
+/home/ikra/opengl-lessons/ders5-es2/build/CMakeFiles/rebuild_cache.dir
+/home/ikra/opengl-lessons/ders5-es2/build/CMakeFiles/edit_cache.dir
+/home/ikra/opengl-lessons/ders5-es2/build/CMakeFiles/ders5.dir
